@@ -1,0 +1,492 @@
+:root{
+  --main-color: #7a27fd;
+}
+body {
+  background-color: #f8fafc;
+}
+/*!---------------------------------- Navbar -----------------------------*/
+.navbar {
+  border-bottom: 2px solid #f1f2f5;
+}
+.logo-brand {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #5a36f8, var(--main-color));
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+img {
+  width: 40px;
+  border-radius: 10px;
+}
+.mainColor {
+  color: var(--main-color);
+}
+/* .main-bg {
+  background-color: var(--main-color);
+} */
+.btn-add {
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #5a36f8, var(--main-color));
+  padding: 10px 18px;
+  border-radius: 13px;
+  border: none;
+  transition: all 0.2s;
+}
+.btn-add:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(122, 39, 253, 0.4);
+}
+.nav-icon {
+  cursor: pointer;
+  font-size: 16px;
+  color: #9ca3af;
+  transition: all 0.2s;
+}
+.nav-icon:hover {
+  color: #364153;
+  background-color: #f3f4f6;
+}
+
+/*!---------- Cards ------------*/
+.upp-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 3px solid #f1f2f5;
+}
+.upp-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.upp-icon.blue {
+  background: #1761fd;
+  background: linear-gradient(
+    316deg,
+    rgba(23, 97, 253, 1) 50%,
+    rgba(40, 123, 255, 1) 70%
+  );
+}
+.upp-icon.orange {
+  background: #ff7400;
+  background: linear-gradient(
+    316deg,
+    rgba(255, 116, 0, 1) 59%,
+    rgba(255, 175, 0, 1) 86%
+  );
+}
+.upp-icon.red {
+  background: #ea001b;
+  background: linear-gradient(
+    316deg,
+    rgba(234, 0, 27, 1) 48%,
+    rgba(252, 26, 79, 1) 73%
+  );
+}
+/*!--------------------- Search --------------------*/
+.search-box {
+  position: relative;
+}
+.search-box i {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+.search-box input {
+  height: 50px;
+  padding-left: 45px;
+  border-radius: 15px;
+}
+
+.empty-state {
+  border-radius: 20px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #9ca3af;
+}
+.empty-state i {
+  font-size: 40px;
+  background-color: rgba(255, 255, 255, 0.251);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 40px;
+  border-radius: 20px;
+}
+/*!------------------------ Side Cards  -------------------------*/
+.side-card {
+  background: #fff;
+  border-radius: 20px;
+  border: 2px solid#EBEDEF;
+}
+.side-header {
+  padding: 14px 16px;
+}
+.side-card.favorites .side-card-header {
+  background: #fff7e6;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+}
+.side-card.emergency .side-card-header {
+  background: #fff0f3;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+}
+.side-card-body {
+  background: #ffffff;
+  padding: 24px 16px;
+  text-align: center;
+  color: #9ca3af;
+  font-weight: 500;
+  border-radius: 30px;
+}
+
+/*!------------------------- Fav Star ------------------*/
+.action-btn.favorite.active i {
+  color: #fbbf24;
+}
+
+/*!----------------- Emergency Star --------------------*/
+.action-btn.emergency.active i {
+  color: #ef4444;
+}
+
+
+/*!------------------ Contact Card ----------------------*/
+.contact-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.06);
+}
+
+/*!----------------- Header -------------------- */
+.contact-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #ff7a00, #ff9f1a);
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.emergency-dot {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 22px;
+  height: 22px;
+  background: #ff4d4f;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info h6 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.phone-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: #e0edff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*!--------------- Body ----------------- */
+.contact-body {
+  margin-top: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.row-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4b5563;
+}
+
+.row-item .icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.icon.purple { background: #ede9fe; color: #7c3aed; }
+.icon.green  { background: #dcfce7; color: #16a34a; }
+.icon.blue   { background: #e0f2fe; color: #0284c7; }
+
+/*!--------------------- Tags --------------------- */
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tag.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.tag.red {
+  background: #ffe4e6;
+  color: #dc2626;
+}
+
+/*!---------------------- Actions ---------------------- */
+.contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #f1f2f5;
+}
+
+.action-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: none;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.action-btn.call {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.action-btn.mail {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.action-btn.favorite.active i {
+  color: #fbbf24;
+}
+
+.action-btn.emergency.active i {
+  color: #ef4444;
+}
+
+.action-btn.edit {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.action-btn.delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+
+/*!---------------------- Avatar Wrapper ------------------------*/
+.avatar {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #ff8a00, #ffb703);
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*!---------------------- Emergency Heart ------------------------*/
+.emergency-dot {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ff4d4f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 11px;
+  border: 2px solid #fff;
+}
+
+/*!------------------------ Favorite Star ------------------------*/
+.favorite-dot {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffd43b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 11px;
+  border: 2px solid #fff;
+}
+
+
+.tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag.green {
+  background: #e9fdf0;
+  color: #16a34a;
+}
+
+.tag.red {
+  background: #ffecec;
+  color: #dc2626;
+}
+
+.tag.yellow {
+  background: #fff7db;
+  color: #ca8a04;
+}
+
+
+/*!------------------ Side Contacts --------------------*/
+.side-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.side-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.side-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.side-avatar.orange {
+  background: linear-gradient(135deg, #ff7a00, #ffae00);
+}
+
+.side-avatar.red {
+  background: linear-gradient(135deg, #ea001b, #ff4d6d);
+}
+
+.side-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.side-phone {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.side-call {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.side-call.green {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.side-call.red {
+  background: #fee2e2;
+  color: #dc2626;
+}
